@@ -6,6 +6,8 @@ To read the full directions, please go to the [practicum instructions](https://a
 
 **Put your HubSpot developer test account custom objects URL link here:** https://app.hubspot.com/contacts/52518109/objects/2-75797577/views/all/list
 
+Note: HubSpot no longer allows new legacy private apps, so this project uses a Service Key with the same scopes.
+
 ___
 ## Tips:
 - Commit to your repository often. Even if you make small tweaks to your code, it’s best to be committing to your repository frequently.
