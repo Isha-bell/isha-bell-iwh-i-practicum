@@ -1,0 +1,16 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet' href='/css/style.css')
+  body
+    h1 Add a pet
+    form(action='/update-cobj' method='POST')
+      label(for='name') Name
+      input#name(type='text' name='name')
+      label(for='species') Species
+      input#species(type='text' name='species')
+      label(for='favorite_treat') Favorite Treat
+      input#favorite_treat(type='text' name='favorite_treat')
+      button(type='submit') Add pet
+    a(href='/') Return to the homepage
